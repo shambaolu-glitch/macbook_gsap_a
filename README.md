@@ -19,7 +19,7 @@
   <h3 align="center">Apple Mabook Website</h3>
 
    <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.linkedin.com/in/shamba-olu-889425395?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium="_blank"><b>Shambaolu-glitch</b></a> YouTube. Join the JSM family!
+     Build this project step by step  on <a href="https://www.linkedin.com/in/shamba-olu-889425395?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium="_blank"><b>Shambaolu-glitch</b></a> Join the JS family!
     </div>
 </div>
 
